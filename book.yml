@@ -1,0 +1,20 @@
+slug: al-istibsar
+source_id: 2628
+source_key: "2628-ar-alestebsar"
+title:
+  original: "الاستبصار"
+  en: "Al-Istibsar"
+author:
+  original: "محمد بن حسن شیخ طوسی ( شیخ الطائفه )"
+language: "ar"
+volume_count: 4
+license: free-publication (as declared by the collection; verify per volume before redistribution)
+status: raw-source
+outputs:
+  web: planned   # Astro static site from content/
+  pdf: planned   # context-lmtx, printable
+  translations: planned  # top-10 world languages, glossary-aligned
+provenance:
+  downloaded_via: ghbook_downloader.py (original URL not recorded)
+  archived_at: 2026-12-05
+  source_files_kept_verbatim: true
