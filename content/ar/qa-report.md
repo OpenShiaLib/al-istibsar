@@ -5,19 +5,18 @@
 | metric | value |
 |---|---|
 | chapters | 30 |
-| blocks | 20497 |
-| source → extracted chars | 2,809,034 → 2,809,034 (0.0% lost) |
-| print page markers | 0 |
+| blocks | 16331 |
+| source → extracted chars | 2,791,590 → 2,791,590 (0.0% lost) |
+| print page markers | 1486 |
 | footnote refs / bodies | 0 / 0 |
 
 ## Blocking (0)
 
 - none
 
-## Warnings (3)
+## Warnings (2)
 
-- duplicate chapter title x4: اشارة
-- 2064 paragraph(s) shorter than 12 chars — check for fragments
+- 138 paragraph(s) shorter than 12 chars — check for fragments
 - 4 chapter(s) with <=2 blocks
 
 ---

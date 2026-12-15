@@ -4,24 +4,21 @@ description: "Reference archive — publication is not endorsement."
 template: splash
 hero:
   title: "الإستبصار المجلد 1"
-  tagline: "30 فصلاً · 0 صفحة طباعية · 0 حاشية"
+  tagline: "30 فصلاً · 1486 صفحة طباعية · 0 حاشية"
   actions:
-    - text: تنزيل EPUB
-      link: https://github.com/OpenShiaLib/al-istibsar/releases/latest/download/al-istibsar-ar.epub
-      icon: download
-    - text: تنزيل PDF
-      link: https://github.com/OpenShiaLib/al-istibsar/releases/latest/download/al-istibsar-ar.pdf
+    - text: تنزيل المجلدات (ZIP)
+      link: https://github.com/OpenShiaLib/al-istibsar/releases/latest/download/al-istibsar-ar-volumes.zip
       icon: download
 ---
 
 هذا النص يُنشر مجردًا كمرجعٍ للبحث، دون أي حكمٍ على محتواه. نشرُه لا يعني التأييدَ ولا التوصيةَ ولا دعوةً إلى الاعتقاد أو العمل.
 
 - [الإستبصار المجلد 1](./001-ch-001/)
-- [اشارة](./002-ch-002/)
+- [الجزء الأول](./002-ch-002/)
 - [كِتَابُ الطّهَارَةِ](./003-ch-003/)
 - [كِتَابُ الصّلَاةِ](./004-ch-004/)
 - [الإستبصار المجلد 2](./005-ch-005/)
-- [اشارة](./006-ch-006/)
+- [الجزء الثاني](./006-ch-006/)
 - [كِتَابُ الزّكَاةِ](./007-ch-007/)
 - [كِتَابُ الصّيَامِ](./008-ch-008/)
 <details>
@@ -30,7 +27,7 @@ hero:
 <ul>
       <li><a href="./009-ch-009/">كِتَابُ الحَجّ</a></li>
       <li><a href="./010-ch-010/">الإستبصار المجلد 3</a></li>
-      <li><a href="./011-ch-011/">اشارة</a></li>
+      <li><a href="./011-ch-011/">الجزء الثالث</a></li>
       <li><a href="./012-ch-012/">كِتَابُ الجِهَادِ</a></li>
       <li><a href="./013-ch-013/">كِتَابُ الدّيُونِ</a></li>
       <li><a href="./014-ch-014/">كِتَابُ الشّهَادَاتِ</a></li>
@@ -40,7 +37,7 @@ hero:
       <li><a href="./018-ch-018/">كِتَابُ النّكَاحِ</a></li>
       <li><a href="./019-ch-019/">كِتَابُ الطّلَاقِ</a></li>
       <li><a href="./020-ch-020/">الإستبصار المجلد 4</a></li>
-      <li><a href="./021-ch-021/">اشارة</a></li>
+      <li><a href="./021-ch-021/">الجزء الرابع</a></li>
       <li><a href="./022-ch-022/">كِتَابُ العِتقِ</a></li>
       <li><a href="./023-ch-023/">كِتَابُ الأَيمَانِ وَ النّذُورِ وَ الكَفّارَاتِ</a></li>
       <li><a href="./024-ch-024/">كِتَابُ الصّيدِ وَ الذّبَائِحِ</a></li>
